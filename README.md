@@ -24,7 +24,8 @@ Paths starting with `docs/` or `mcp/` are from the repo root; `skills/...` and `
 2. Test the three tools in MCP Inspector against `https://mcp.emberlens.app/mcp`.
 3. Add the URL as a custom connector in the Claude app. Run the mango prompt in `docs/emberlens-mcp-to-skill-brief.md`, section Acceptance.
 4. In a fresh Claude Code session, install the plugin with the two lines above and run the mango prompt in `docs/emberlens-mcp-to-skill-brief.md`, section Acceptance. Then disable the `emberlens` MCP server (in Claude Code, with `/mcp`) and check the skill-only flow.
-5. Measure speed and memory on a real iPhone and fill the table in `skills/emberlens/references/estimate.md` (it says `not measured yet` until then).
-6. At claude.ai/directory/manage, submit the connector as an MCP connector and `plugin/` as a plugin bundle.
+5. Release `emberlens-sdk` 0.4.0 (it has `emberlens check`) to PyPI first, following `sdk/PUBLISHING.md` section 5. Submit the plugin only after it is on PyPI. An older SDK fails at "Check the dataset" with `invalid choice: 'check'`.
+6. Measure speed and memory on a real iPhone and fill the table in `skills/emberlens/references/estimate.md` (it says `not measured yet` until then).
+7. At claude.ai/directory/manage, submit the connector as an MCP connector and `plugin/` as a plugin bundle.
 
 When a feature in the skill's "Needs the next app update" section ships in the App Store, move its line and bump the plugin version.
