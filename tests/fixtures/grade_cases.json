@@ -1,0 +1,767 @@
+{
+  "_from": "mcp/src/tools/grade_model.mjs gradeModel.run({ grade }, ctx), generated 2026-12-06",
+  "cases": [
+    {
+      "name": "no photo notes",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": false,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "over",
+            "classes": [
+              "over"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "raw"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [],
+        "label_slices": [
+          {
+            "label": "ripe",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.5,
+            "weak": true
+          }
+        ]
+      },
+      "text": "Grade my model is part of Emberlens Premium. It needs photo notes in the export. In the app, export again with \"Add photo notes\" on, train again, then share the new grade."
+    },
+    {
+      "name": "weak in dim light",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "over",
+            "classes": [
+              "over"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "raw"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [],
+        "label_slices": [
+          {
+            "label": "ripe",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.5,
+            "weak": true
+          }
+        ]
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- ripe: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    },
+    {
+      "name": "mixed up and long name",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "over",
+            "classes": [
+              "over"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "raw"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [
+          {
+            "label": "ripe",
+            "taken_for": "over",
+            "count": 4,
+            "share": 0.2
+          },
+          {
+            "label": "raw",
+            "taken_for": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "count": 3,
+            "share": 0.15
+          }
+        ],
+        "slices": [],
+        "label_slices": []
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe is taken for over in 20% of its tests (4 times).\n- raw is taken for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx in 15% of its tests (3 times).\n\nTips for the next photos:\n- ripe: Often taken for over: show what sets it apart\n- raw: Often taken for another label: show what sets it apart\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    },
+    {
+      "name": "dim and small slices",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "over",
+            "classes": [
+              "over"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "raw"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [],
+        "label_slices": [
+          {
+            "label": "ripe",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.5,
+            "weak": true
+          },
+          {
+            "label": "ripe",
+            "by": "size",
+            "value": "small",
+            "n": 12,
+            "score": 0.5,
+            "weak": true
+          }
+        ]
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n- ripe: 50% right on small boxes (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- ripe: Model misses it in dim light: take more there / Model misses small ones: take some from farther away\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    },
+    {
+      "name": "weak label general tip",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.4,
+            "precision": 0.9,
+            "weak": true
+          },
+          {
+            "label": "over",
+            "classes": [
+              "over"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [],
+        "label_slices": []
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 40% right, clearly lower than the other labels.\n\nTips for the next photos:\n- ripe: Model often misses it: take more, in new places\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    },
+    {
+      "name": "too few test items",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "raw"
+            ],
+            "n": 4,
+            "score": null,
+            "precision": null,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [],
+        "label_slices": []
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nNo clear weak spots. More photos of every label still help.\n\nToo few test photos to judge: raw (10 test items each are needed)."
+    },
+    {
+      "name": "other and unknown labels",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "other",
+            "classes": [
+              "other"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "pear",
+            "classes": [
+              "pear"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [],
+        "label_slices": [
+          {
+            "label": "other",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.5,
+            "weak": true
+          },
+          {
+            "label": "pear",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.5,
+            "weak": true
+          }
+        ]
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- other: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n- pear: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- pear: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    },
+    {
+      "name": "sdk classifier line",
+      "grade": {
+        "grade_version": 1,
+        "kind": "classifier",
+        "unit": "crop",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 30,
+          "score": 0.833
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "mango"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 1,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "mango"
+            ],
+            "n": 9,
+            "score": null,
+            "precision": 0.818,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [
+          {
+            "by": "light",
+            "value": "normal",
+            "n": 20,
+            "score": 0.9,
+            "weak": false
+          },
+          {
+            "by": "size",
+            "value": "medium",
+            "n": 29,
+            "score": 0.931,
+            "weak": false
+          }
+        ],
+        "label_slices": [
+          {
+            "label": "ripe",
+            "by": "light",
+            "value": "normal",
+            "n": 20,
+            "score": 0.9,
+            "weak": false
+          }
+        ]
+      },
+      "text": "Grade: 83% right on 30 test items.\n\nNo clear weak spots. More photos of every label still help.\n\nToo few test photos to judge: raw (10 test items each are needed)."
+    },
+    {
+      "name": "all slice kinds, overall null, rounding",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "crop",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 0,
+          "score": null
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "over",
+            "classes": [
+              "over"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "raw"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [
+          {
+            "label": "over",
+            "taken_for": "raw",
+            "count": 2,
+            "share": null
+          }
+        ],
+        "slices": [
+          {
+            "by": "light",
+            "value": "dim",
+            "n": 5,
+            "score": 0.125,
+            "weak": true
+          },
+          {
+            "by": "sharp",
+            "value": "blurry",
+            "n": 7,
+            "score": 0.005,
+            "weak": true
+          },
+          {
+            "by": "size",
+            "value": "weird",
+            "n": 3,
+            "score": 0.5,
+            "weak": true
+          }
+        ],
+        "label_slices": [
+          {
+            "label": "ripe",
+            "by": "light",
+            "value": "bright",
+            "n": 9,
+            "score": 0.145,
+            "weak": true
+          },
+          {
+            "label": "over",
+            "by": "sharp",
+            "value": "blurry",
+            "n": 9,
+            "score": 0.3,
+            "weak": true
+          },
+          {
+            "label": "raw",
+            "by": "size",
+            "value": "large",
+            "n": 9,
+            "score": 0.35,
+            "weak": true
+          },
+          {
+            "label": "ripe",
+            "by": "light",
+            "value": "normal",
+            "n": 9,
+            "score": 0.2,
+            "weak": true
+          }
+        ]
+      },
+      "text": "Grade: no test photos.\n\nWeak spots:\n- ripe: 14% right in bright light (9 test crops), clearly lower than elsewhere.\n- ripe: 20% right in normal light (9 test crops), clearly lower than elsewhere.\n- over: 30% right in blurry photos (9 test crops), clearly lower than elsewhere.\n- raw: 35% right on close-ups (9 test crops), clearly lower than elsewhere.\n- over is taken for raw in 0% of its tests (2 times).\n- All labels: 13% right in dim light (5 test crops).\n- All labels: 1% right in blurry photos (7 test crops).\n- All labels: 50% right where size is weird (3 test crops).\n\nTips for the next photos:\n- ripe: Model misses it in bright light: take more there\n- over: Model misses it in blurry photos: add a few / Often taken for raw: show what sets it apart\n- raw: Model misses close-ups: take some up close\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    },
+    {
+      "name": "more than eight findings",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "l0",
+            "classes": [
+              "l0"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l1",
+            "classes": [
+              "l1"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l2",
+            "classes": [
+              "l2"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l3",
+            "classes": [
+              "l3"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l4",
+            "classes": [
+              "l4"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l5",
+            "classes": [
+              "l5"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l6",
+            "classes": [
+              "l6"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l7",
+            "classes": [
+              "l7"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l8",
+            "classes": [
+              "l8"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "l9",
+            "classes": [
+              "l9"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [],
+        "slices": [],
+        "label_slices": [
+          {
+            "label": "l0",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.1,
+            "weak": true
+          },
+          {
+            "label": "l1",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.11,
+            "weak": true
+          },
+          {
+            "label": "l2",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.12000000000000001,
+            "weak": true
+          },
+          {
+            "label": "l3",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.13,
+            "weak": true
+          },
+          {
+            "label": "l4",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.14,
+            "weak": true
+          },
+          {
+            "label": "l5",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.15000000000000002,
+            "weak": true
+          },
+          {
+            "label": "l6",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.16,
+            "weak": true
+          },
+          {
+            "label": "l7",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.17,
+            "weak": true
+          },
+          {
+            "label": "l8",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.18,
+            "weak": true
+          },
+          {
+            "label": "l9",
+            "by": "light",
+            "value": "dim",
+            "n": 12,
+            "score": 0.19,
+            "weak": true
+          }
+        ]
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- l0: 10% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l1: 11% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l2: 12% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l3: 13% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l4: 14% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l5: 15% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l6: 16% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l7: 17% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- l0: Model misses it in dim light: take more there\n- l1: Model misses it in dim light: take more there\n- l2: Model misses it in dim light: take more there\n- l3: Model misses it in dim light: take more there\n- l4: Model misses it in dim light: take more there\n- l5: Model misses it in dim light: take more there\n- l6: Model misses it in dim light: take more there\n- l7: Model misses it in dim light: take more there\n- l8: Model misses it in dim light: take more there\n- l9: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    }
+  ]
+}
