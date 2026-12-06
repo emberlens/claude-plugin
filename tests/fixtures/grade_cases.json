@@ -563,6 +563,69 @@
       "text": "Grade: no test photos.\n\nWeak spots:\n- ripe: 14% right in bright light (9 test crops), clearly lower than elsewhere.\n- ripe: 20% right in normal light (9 test crops), clearly lower than elsewhere.\n- over: 30% right in blurry photos (9 test crops), clearly lower than elsewhere.\n- raw: 35% right on close-ups (9 test crops), clearly lower than elsewhere.\n- over is taken for raw in 0% of its tests (2 times).\n- All labels: 13% right in dim light (5 test crops).\n- All labels: 1% right in blurry photos (7 test crops).\n- All labels: 50% right where size is weird (3 test crops).\n\nTips for the next photos:\n- ripe: Model misses it in bright light: take more there\n- over: Model misses it in blurry photos: add a few / Often taken for raw: show what sets it apart\n- raw: Model misses close-ups: take some up close\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
     },
     {
+      "name": "astral label name makes the tip too long in UTF-16",
+      "grade": {
+        "grade_version": 1,
+        "kind": "detector",
+        "unit": "box",
+        "min_n": 10,
+        "photo_notes": true,
+        "overall": {
+          "n": 60,
+          "score": 0.8
+        },
+        "labels": [
+          {
+            "label": "ripe",
+            "classes": [
+              "ripe"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "over",
+            "classes": [
+              "over"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          },
+          {
+            "label": "raw",
+            "classes": [
+              "raw"
+            ],
+            "n": 20,
+            "score": 0.9,
+            "precision": 0.9,
+            "weak": false
+          }
+        ],
+        "mixed_up": [
+          {
+            "label": "ripe",
+            "taken_for": "🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭",
+            "count": 2,
+            "share": 0.1
+          },
+          {
+            "label": "raw",
+            "taken_for": "🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭",
+            "count": 2,
+            "share": 0.1
+          }
+        ],
+        "slices": [],
+        "label_slices": []
+      },
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe is taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭 in 10% of its tests (2 times).\n- raw is taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭 in 10% of its tests (2 times).\n\nTips for the next photos:\n- ripe: Often taken for another label: show what sets it apart\n- raw: Often taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭: show what sets it apart\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+    },
+    {
       "name": "more than eight findings",
       "grade": {
         "grade_version": 1,

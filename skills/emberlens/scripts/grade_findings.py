@@ -22,7 +22,7 @@ import sys
 MAX_TIPS = 3
 MAX_TIP = 80
 OTHER = "other"
-LINE_BREAK = re.compile("[\x00-\x1f\x7f-\x9f  ]")
+LINE_BREAK = re.compile(r"[\x00-\x1f\x7f-\x9f\u2028\u2029]")
 
 # Where a slice is, in words; and the tip when the model is weak there (None: no tip).
 PLACES = {
@@ -55,8 +55,19 @@ def place(s: dict):
     return PLACES.get("%s:%s" % (s["by"], s["value"])) or ("where %s is %s" % (s["by"], s["value"]), None)
 
 
+def js_trim(text: str) -> str:
+    # JS String.trim also strips U+FEFF, which Python's strip() does not.
+    previous = None
+    while previous != text:
+        previous = text
+        text = text.strip().strip("\ufeff")
+    return text
+
+
 def tip_ok(tip: str) -> bool:
-    return 0 < len(tip) <= MAX_TIP and tip == tip.strip() and not LINE_BREAK.search(tip)
+    # JS and the app count UTF-16 code units, not code points.
+    units = len(tip.encode("utf-16-le")) // 2
+    return 0 < units <= MAX_TIP and tip == js_trim(tip) and not LINE_BREAK.search(tip)
 
 
 def mixed_tip(other: str) -> str:

@@ -107,6 +107,22 @@ class GradeFindingsTest(unittest.TestCase):
         g = grade(mixed_up=[{"label": "raw", "taken_for": "over", "count": 3, "share": 0.15}])
         self.assertEqual(gf.tip_changes(r, g)[0]["tips"], ["Often taken for over: show what sets it apart"])
 
+    def test_tip_length_counts_utf16_units(self):
+        fallback = "Often taken for another label: show what sets it apart"
+        r = recipe({"name": "raw"})
+        mango = "\U0001F96D"
+        g = grade(mixed_up=[{"label": "raw", "taken_for": mango * 28, "count": 3, "share": 0.1}])
+        self.assertEqual(gf.tip_changes(r, g)[0]["tips"], [fallback])
+        g = grade(mixed_up=[{"label": "raw", "taken_for": mango * 10, "count": 3, "share": 0.1}])
+        self.assertEqual(gf.tip_changes(r, g)[0]["tips"], ["Often taken for %s: show what sets it apart" % (mango * 10)])
+
+    def test_tip_ok_matches_js_trim_and_line_breaks(self):
+        self.assertFalse(gf.tip_ok("\ufeffabc"))
+        self.assertFalse(gf.tip_ok("abc\ufeff"))
+        self.assertFalse(gf.tip_ok("a\u2028b"))
+        self.assertFalse(gf.tip_ok("a\nb"))
+        self.assertTrue(gf.tip_ok("a b"))
+
     def test_cli_json(self):
         g = grade(label_slices=[DIM])
         with tempfile.TemporaryDirectory() as d:
