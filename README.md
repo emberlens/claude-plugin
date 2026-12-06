@@ -1,0 +1,30 @@
+# Emberlens plugin for Claude
+
+This plugin gives Claude two things:
+
+- **The Emberlens skill** (`skills/emberlens/`). It checks and trains a dataset from an Emberlens export, reads a model grade, adds the model or the app-ready kit to an iOS, Android, Flutter or React Native app, estimates phone speed, and explains app and SDK errors. It runs on your computer.
+- **The Emberlens connector** (`.mcp.json`). Three read-only tools at `https://mcp.emberlens.app/mcp`: `check_fit`, `plan_dataset` and `change_project`. The connector stores nothing and keeps no logs.
+
+Docs: https://emberlens.app/connector.html
+
+## Install
+
+```
+claude plugin marketplace add <path to this repo>
+claude plugin install emberlens@emberlens
+```
+
+To try the skill alone, install the plugin and remove the connector.
+
+## Owner steps (before submitting)
+
+Only the owner can do these. See `docs/connector-submission.md` for the fields to paste.
+
+1. Deploy the Worker: `npx wrangler deploy` in `mcp/`.
+2. Test the three tools in MCP Inspector against `https://mcp.emberlens.app/mcp`.
+3. Add the URL as a custom connector in the Claude app. Run the mango prompt from the brief's Acceptance.
+4. In a fresh Claude Code session, install the plugin with the two lines above and run the mango prompt. Then remove the connector and check the skill-only flow.
+5. Measure speed and memory on a real iPhone and fill the table in `skills/emberlens/references/estimate.md` (it says `not measured yet` until then).
+6. At claude.ai/directory/manage, submit the connector as an MCP connector and `plugin/` as a plugin bundle.
+
+When a feature in the skill's "Needs the next app update" section ships in the App Store, move its line and bump the plugin version.
