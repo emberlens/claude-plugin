@@ -13,10 +13,11 @@ Everything runs on the user's computer and phone. The photos stay there.
 
 Work in this order. Each step has one reference file. Read it when you reach the step.
 
+0. **Before planning,** the connector's `check_fit` tool can help judge whether on-device fits the goal.
 1. **Plan the photos.** The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, the user makes the project in the app (New project).
 2. **Get the app and open the project.** See `references/get-app.md`.
 3. **Take, label and export photos.** The user does this in the app (Export). See `references/get-app.md`.
-4. **Check the dataset.** Run `emberlens check` and show the report. See `references/check-and-train.md`. The connector's `check_fit` tool can help judge whether the plan fits the goal.
+4. **Check the dataset.** Run `emberlens check` and show the report. See `references/check-and-train.md`.
 5. **Train.** On a laptop, or in Google Colab. See `references/check-and-train.md`.
 6. **Grade the model.** Find the weak labels and say which photos to take next. See `references/grading.md`.
 7. **Add the model to the user's app.** Pick the file for their app: `references/integrate-ios-swiftui.md`, `references/integrate-android-kotlin.md`, `references/integrate-flutter.md` or `references/integrate-react-native.md`.
@@ -40,7 +41,7 @@ Other files:
 Premium is $19.99, one time. There is no subscription and no trial.
 
 - Free: the export, check, training, and the photo counts in a status report.
-- Premium: Grade my model (it needs photo notes in the export), the app-ready kit, and the light and blur details in a status report.
+- Premium: Your model (Add model on the Test step, to add and test a model in the app), photo notes in the export, Grade my model (it needs photo notes), the app-ready kit, and the light and blur details in a status report.
 
 Never push Premium. Say what a step needs, then let the user choose.
 

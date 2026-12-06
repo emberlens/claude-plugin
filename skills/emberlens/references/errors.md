@@ -13,11 +13,17 @@ python3 -m venv ~/.emberlens
 ~/.emberlens/bin/pip install emberlens-sdk
 ```
 
+## The SDK is too old for the command
+
+Error: `argument command: invalid choice: 'check'` (or another command name)
+
+The installed SDK is older than the skill. Run `~/.emberlens/bin/pip install --upgrade emberlens-sdk`, then run the command again. If pip cannot find a newer version, the new SDK is not on PyPI yet: tell the person and stop.
+
 ## The computer ran out of memory while training
 
 Error: `CUDA out of memory`, `MPS backend out of memory` or `MPS out of memory`
 
-The computer ran out of memory while training. Run the train command again with an `--epochs` value smaller than the one you used (the default is 5 for classify and 10 for detect). If it still fails, train in Google Colab instead (see `check-and-train.md`).
+The computer ran out of memory while training. Train in Google Colab instead (see `check-and-train.md`). A smaller `--epochs` value only makes training shorter. It does not lower the peak memory.
 
 ## The export path is wrong
 

@@ -22,7 +22,7 @@ If the training ran in Colab, the notebook prints the same line.
 
 ## Read the grade
 
-Save the pasted text to a file, or pipe it in. Run the script that comes with this skill:
+Save the pasted text to a file, or pipe it in. Run the script that comes with this skill. Use its full path, which is `scripts/grade_findings.py` in this skill's folder (the commands below show the short path):
 
 ```
 python3 scripts/grade_findings.py 'grade.txt'

@@ -117,7 +117,7 @@
           }
         ]
       },
-      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- ripe: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- ripe: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     },
     {
       "name": "mixed up and long name",
@@ -180,7 +180,7 @@
         "slices": [],
         "label_slices": []
       },
-      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe is taken for over in 20% of its tests (4 times).\n- raw is taken for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx in 15% of its tests (3 times).\n\nTips for the next photos:\n- ripe: Often taken for over: show what sets it apart\n- raw: Often taken for another label: show what sets it apart\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe is taken for over in 20% of its tests (4 times).\n- raw is taken for xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx in 15% of its tests (3 times).\n\nTips for the next photos:\n- ripe: Often taken for over: show what sets it apart\n- raw: Often taken for another label: show what sets it apart\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     },
     {
       "name": "dim and small slices",
@@ -247,7 +247,7 @@
           }
         ]
       },
-      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n- ripe: 50% right on small boxes (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- ripe: Model misses it in dim light: take more there / Model misses small ones: take some from farther away\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n- ripe: 50% right on small boxes (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- ripe: Model misses it in dim light: take more there / Model misses small ones: take some from farther away\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     },
     {
       "name": "weak label general tip",
@@ -287,7 +287,7 @@
         "slices": [],
         "label_slices": []
       },
-      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 40% right, clearly lower than the other labels.\n\nTips for the next photos:\n- ripe: Model often misses it: take more, in new places\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe: 40% right, clearly lower than the other labels.\n\nTips for the next photos:\n- ripe: Model often misses it: take more, in new places\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     },
     {
       "name": "too few test items",
@@ -384,7 +384,7 @@
           }
         ]
       },
-      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- other: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n- pear: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- pear: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- other: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n- pear: 50% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- pear: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     },
     {
       "name": "sdk classifier line",
@@ -560,7 +560,7 @@
           }
         ]
       },
-      "text": "Grade: no test photos.\n\nWeak spots:\n- ripe: 14% right in bright light (9 test crops), clearly lower than elsewhere.\n- ripe: 20% right in normal light (9 test crops), clearly lower than elsewhere.\n- over: 30% right in blurry photos (9 test crops), clearly lower than elsewhere.\n- raw: 35% right on close-ups (9 test crops), clearly lower than elsewhere.\n- over is taken for raw in 0% of its tests (2 times).\n- All labels: 13% right in dim light (5 test crops).\n- All labels: 1% right in blurry photos (7 test crops).\n- All labels: 50% right where size is weird (3 test crops).\n\nTips for the next photos:\n- ripe: Model misses it in bright light: take more there\n- over: Model misses it in blurry photos: add a few / Often taken for raw: show what sets it apart\n- raw: Model misses close-ups: take some up close\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: no test photos.\n\nWeak spots:\n- ripe: 14% right in bright light (9 test crops), clearly lower than elsewhere.\n- ripe: 20% right in normal light (9 test crops), clearly lower than elsewhere.\n- over: 30% right in blurry photos (9 test crops), clearly lower than elsewhere.\n- raw: 35% right on close-ups (9 test crops), clearly lower than elsewhere.\n- over is taken for raw in 0% of its tests (2 times).\n- All labels: 13% right in dim light (5 test crops).\n- All labels: 1% right in blurry photos (7 test crops).\n- All labels: 50% right where size is weird (3 test crops).\n\nTips for the next photos:\n- ripe: Model misses it in bright light: take more there\n- over: Model misses it in blurry photos: add a few / Often taken for raw: show what sets it apart\n- raw: Model misses close-ups: take some up close\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     },
     {
       "name": "astral label name makes the tip too long in UTF-16",
@@ -623,7 +623,7 @@
         "slices": [],
         "label_slices": []
       },
-      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe is taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭 in 10% of its tests (2 times).\n- raw is taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭 in 10% of its tests (2 times).\n\nTips for the next photos:\n- ripe: Often taken for another label: show what sets it apart\n- raw: Often taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭: show what sets it apart\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- ripe is taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭 in 10% of its tests (2 times).\n- raw is taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭 in 10% of its tests (2 times).\n\nTips for the next photos:\n- ripe: Often taken for another label: show what sets it apart\n- raw: Often taken for 🥭🥭🥭🥭🥭🥭🥭🥭🥭🥭: show what sets it apart\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     },
     {
       "name": "more than eight findings",
@@ -824,7 +824,7 @@
           }
         ]
       },
-      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- l0: 10% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l1: 11% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l2: 12% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l3: 13% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l4: 14% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l5: 15% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l6: 16% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l7: 17% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- l0: Model misses it in dim light: take more there\n- l1: Model misses it in dim light: take more there\n- l2: Model misses it in dim light: take more there\n- l3: Model misses it in dim light: take more there\n- l4: Model misses it in dim light: take more there\n- l5: Model misses it in dim light: take more there\n- l6: Model misses it in dim light: take more there\n- l7: Model misses it in dim light: take more there\n- l8: Model misses it in dim light: take more there\n- l9: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Export project file) and say \"add the tips\"."
+      "text": "Grade: 80% right on 60 test items.\n\nWeak spots:\n- l0: 10% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l1: 11% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l2: 12% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l3: 13% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l4: 14% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l5: 15% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l6: 16% right in dim light (12 test boxes), clearly lower than elsewhere.\n- l7: 17% right in dim light (12 test boxes), clearly lower than elsewhere.\n\nTips for the next photos:\n- l0: Model misses it in dim light: take more there\n- l1: Model misses it in dim light: take more there\n- l2: Model misses it in dim light: take more there\n- l3: Model misses it in dim light: take more there\n- l4: Model misses it in dim light: take more there\n- l5: Model misses it in dim light: take more there\n- l6: Model misses it in dim light: take more there\n- l7: Model misses it in dim light: take more there\n- l8: Model misses it in dim light: take more there\n- l9: Model misses it in dim light: take more there\n\nTo add them to the project, share the project file from the app (Project settings, Share, Export project file) and say \"add the tips\"."
     }
   ]
 }

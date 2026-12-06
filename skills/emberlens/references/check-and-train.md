@@ -43,7 +43,7 @@ What each line means:
 - Each label shows its count against the target and how many it is short. Photos to take next go to the labels that are short.
 - Balance shows when one label has 5 times as many boxes as another or more. Ask for more photos of the small one.
 - Duplicates: say which photos to drop. Near duplicates are photos that look almost the same. Plain or flat photos (blank backgrounds) can show as near duplicates when they are not. Look at them before you drop any.
-- Blur needs photo notes in the export. Without them the report says: Blur: not checked. Export with "Add photo notes" on to check it. Never read that as "no blurry photos". Add photo notes needs the next app update (see SKILL.md).
+- Blur needs photo notes in the export (photo notes are a Premium export option). Without them the report says: Blur: not checked. Export with "Add photo notes" on to check it. Never read that as "no blurry photos". Add photo notes needs the next app update (see SKILL.md).
 - If the report says Near duplicates are not checked, run `~/.emberlens/bin/emberlens install images` and check again.
 
 If the export has photo notes, `~/.emberlens/bin/emberlens info '/path/to/export.zip'` shows how many photos are blurry, dim or bright (this needs Add photo notes, from the next app update). If most photos of a label are dim or bright, suggest more photos of that label in the other light. Suggest dropping blurry photos in the app (Review, Drop).
@@ -84,7 +84,7 @@ Use `--kind classify` for a classifier. `--epochs N` sets the rounds (default 5 
 
 4. Tell the person the last line it prints. It looks like this: Model: <path>  Test: <right> of <total> right (<pct>%)
 
-5. Tell the person: "Send the .onnx to your iPhone with AirDrop. In Emberlens, open Project settings, then Your model, and add it. Then run Test."
+5. Tell the person: "Send the .onnx to your iPhone with AirDrop. In Emberlens, open the Test step and tap Add model, then pick the .onnx." Say that Add model (Your model) needs Premium, $19.99 one time, and let the person choose.
 
 6. If the person is building an app, read the integration file for their app next (see SKILL.md).
 
@@ -98,7 +98,7 @@ Open this notebook: https://colab.research.google.com/github/emberlens/sdk/blob/
 
 1. On the iPhone, export the project. Save the zip to Google Drive with the share sheet.
 2. Open the link, press Run all, and allow Drive.
-3. When it ends, open the .onnx on the iPhone from Files, under Google Drive, and add it in Project settings, Your model.
+3. When it ends, open the .onnx on the iPhone from Files, under Google Drive, and add it: open the Test step in Emberlens, tap Add model, then pick the .onnx. Add model needs Premium.
 
 If the user exports to Google Drive from the app, they can skip the share sheet. After training, they tap Get model from Drive on the Test step. This needs the next app update (see SKILL.md).
 

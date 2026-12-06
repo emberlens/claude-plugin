@@ -130,7 +130,7 @@ def render_text(grade: dict) -> str:
     planned = "\n".join("- %s: %s" % (label, " / ".join(lst)) for label, lst in tips.items())
     return (
         "%sTips for the next photos:\n%s\n\n" % (head, planned)
-        + 'To add them to the project, share the project file from the app (Project settings, Export project file) and say "add the tips".'
+        + 'To add them to the project, share the project file from the app (Project settings, Share, Export project file) and say "add the tips".'
     )
 
 

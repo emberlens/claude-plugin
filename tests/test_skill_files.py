@@ -141,6 +141,21 @@ class SkillFilesTest(unittest.TestCase):
             for bad in ("roboflow", "edge impulse", "from claude"):
                 self.assertNotIn(bad, text, f.name)
 
+    def test_no_project_settings_your_model_path(self):
+        for f in all_skill_files():
+            text = " ".join(read(f).split())
+            self.assertNotIn("Project settings, then Your model", text, f.name)
+            self.assertNotIn("Project settings, Your model", text, f.name)
+
+    def test_premium_list_names_your_model_and_photo_notes(self):
+        text = read(SKILL / "SKILL.md")
+        line = [l for l in text.splitlines() if l.startswith("- Premium:")][0]
+        self.assertIn("Your model", line)
+        self.assertIn("photo notes", line)
+
+    def test_errors_covers_old_sdk(self):
+        self.assertIn("invalid choice: 'check'", read(SKILL / "references" / "errors.md"))
+
 
 if __name__ == "__main__":
     unittest.main()
