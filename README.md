@@ -29,3 +29,7 @@ Paths starting with `docs/` or `mcp/` are from the repo root; `skills/...` and `
 7. At claude.ai/directory/manage, submit the connector as an MCP connector and `plugin/` as a plugin bundle.
 
 When a feature in the skill's "Needs the next app update" section ships in the App Store, move its line and bump the plugin version.
+
+## Tests
+
+The tests are outside this folder, so they do not ship with the plugin. From the repo root, run `python3 -m unittest discover -s tests/plugin`.
