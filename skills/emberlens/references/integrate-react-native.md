@@ -74,10 +74,14 @@ import UIKit
 @objc(EmberlensKit)
 final class EmberlensKit: NSObject {
     private var loaded: EmberlensModel?
+    private let lock = NSLock()
 
     @objc static func requiresMainQueueSetup() -> Bool { false }
 
+    // Called from background threads: the lock keeps it to one model.
     private func loadModel() throws -> EmberlensModel {
+        lock.lock()
+        defer { lock.unlock() }
         if let loaded { return loaded }
         let made = try EmberlensModel(
             modelURL: Bundle.main.url(forResource: "model", withExtension: "onnx")!,
@@ -207,7 +211,7 @@ export function EmberlensScreen() {
     if (!uri) return;
     setMessage('Working...');
     try {
-      const path = uri.replace('file://', '');
+      const path = decodeURIComponent(uri.replace('file://', ''));
       const found: Found[] = await NativeModules.EmberlensKit.findAndName(path);
       setLines(found.map((f) => `${f.name ?? 'unknown'}  ${Math.round(f.score * 100)}%`));
       setMessage(found.length === 0 ? 'Nothing found.' : `Found ${found.length}.`);

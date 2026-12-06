@@ -6,13 +6,13 @@ It is Premium ($19.99 one time), and it needs the next app update (see SKILL.md)
 
 ## Get the grade
 
-After training, the SDK prints a line that starts with "Model grade". To print it again, run:
+Both `train` and `make-model` print a line that starts with "Model grade" at the end of training. To print it again, run:
 
 ```
 ~/.emberlens/bin/emberlens grade 'MODEL-FOLDER'
 ```
 
-`MODEL-FOLDER` is the model folder that `train` printed. This prints:
+`MODEL-FOLDER` is the model folder that `train` printed, or its `report.json`. This prints:
 
 Model grade (numbers and label names only). To find weak labels, paste the next line into your AI assistant and say "grade my model":
 

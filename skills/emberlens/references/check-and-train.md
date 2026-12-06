@@ -46,7 +46,7 @@ What each line means:
 - Blur needs photo notes in the export. Without them the report says: Blur: not checked. Export with "Add photo notes" on to check it. Never read that as "no blurry photos". Add photo notes needs the next app update (see SKILL.md).
 - If the report says Near duplicates are not checked, run `~/.emberlens/bin/emberlens install images` and check again.
 
-If most photos of a label are dim or bright, suggest more photos of that label in the other light. Suggest dropping blurry photos in the app (Review, Drop).
+If the export has photo notes, `~/.emberlens/bin/emberlens info '/path/to/export.zip'` shows how many photos are blurry, dim or bright (this needs Add photo notes, from the next app update). If most photos of a label are dim or bright, suggest more photos of that label in the other light. Suggest dropping blurry photos in the app (Review, Drop).
 
 Fix the dataset first when a label is far short or the report shows many duplicates. Training on a weak dataset wastes time.
 

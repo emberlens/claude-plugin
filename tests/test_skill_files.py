@@ -17,6 +17,15 @@ INTEGRATIONS = [r for r in REFS if r.startswith("integrate-")]
 TEMPLATES = REPO / "packages" / "emberlens_domain" / "lib" / "kit" / "templates"
 
 
+DESCRIPTION = (
+    "Train, grade and ship a custom image model that runs on the phone, from an Emberlens export. "
+    "Use when the user has an Emberlens export zip or project file, wants to check or train a dataset from it "
+    '(laptop or Google Colab), pastes an Emberlens "Model grade" line or report.json, wants to add an Emberlens '
+    "model or app-ready kit to an iOS, Android, Flutter or React Native app, asks how fast a model runs on a phone, "
+    "pastes an Emberlens status report, or hits an Emberlens app or SDK error."
+)
+
+
 def read(path: Path) -> str:
     return path.read_text(encoding="utf-8")
 
@@ -26,11 +35,15 @@ def all_skill_files():
 
 
 def kit_functions() -> set:
+    """Names of the public functions in the three kit templates."""
     names = set()
     for f in ("swift_template.dart", "kotlin_template.dart", "dart_template.dart"):
-        text = read(TEMPLATES / f)
-        names |= set(re.findall(r"\b(?:func|fun)\s+(\w+)\s*\(", text))
-        names |= set(re.findall(r"Future<[^\n(]*>\s+(\w+)\s*\(", text))
+        for line in read(TEMPLATES / f).splitlines():
+            if re.search(r"\b(?:private|fileprivate)\b", line):
+                continue
+            m = re.search(r"\b(?:func|fun)\s+(\w+)\s*\(", line) or re.search(r"Future<[^\n(]*>\s+(\w+)\s*\(", line)
+            if m and not m.group(1).startswith("_"):
+                names.add(m.group(1))
     return names
 
 
@@ -40,6 +53,7 @@ class SkillFilesTest(unittest.TestCase):
         m = re.match(r"---\nname: (.+)\ndescription: (.+)\n---\n", text)
         self.assertIsNotNone(m)
         self.assertEqual(m.group(1), "emberlens")
+        self.assertEqual(m.group(2), DESCRIPTION)
         self.assertTrue(1 <= len(m.group(2)) <= 1024)
 
     def test_every_reference_exists_and_is_linked(self):
@@ -94,12 +108,21 @@ class SkillFilesTest(unittest.TestCase):
             for call in re.findall(r"\b(?:model|EmberlensModel)\.(\w+)\(", text):
                 self.assertIn(call, kit, "%s calls %s" % (r, call))
 
+    def test_react_native_js_calls_defined_methods(self):
+        text = read(SKILL / "references" / "integrate-react-native.md")
+        defined = set(re.findall(r"@ReactMethod\s+fun\s+(\w+)", text))
+        defined &= set(re.findall(r"RCT_EXTERN_METHOD\((\w+)", text))
+        self.assertTrue(defined)
+        called = set(re.findall(r"NativeModules\.EmberlensKit\.(\w+)\(", text))
+        self.assertTrue(called)
+        self.assertLessEqual(called, defined)
+
     def test_next_update_heading(self):
         text = read(SKILL / "SKILL.md")
         self.assertIn("## Needs the next app update", text)
         section = text.split("## Needs the next app update", 1)[1]
         for feature in ("app-ready kit", "Add photo notes", "Grade my model", "Get model from Drive"):
-            self.assertIn(feature, section)
+            self.assertIn(feature.lower(), section.lower())
 
     def test_estimate_has_no_invented_speed(self):
         rows = [l for l in read(SKILL / "references" / "estimate.md").splitlines() if l.startswith("|")]

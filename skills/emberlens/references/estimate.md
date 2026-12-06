@@ -14,9 +14,9 @@ Say only what the table says. A cell that says "not measured yet" has no number.
 
 Where the numbers come from:
 
-- Input sizes: the SDK. `size=224` for classifiers in `sdk/python/emberlens/train.py`; `DETECTOR_SIZE = 320` in `sdk/python/emberlens/torch_data.py`. The phone-trained classifier writes `size` 224 (phone training design, 2026-11-24).
-- 44.7 MB: the repo's task note `docs/tasks/A2.md`, for an exported ResNet-18 test model. Export prints the real size of each file it writes ("Saved ... MB").
-- A classifier kit also carries `finder.onnx` (YOLOX-Nano, 3.7 MB, from `docs/architecture/Architecture - Native core.md`). That file finds the boxes. It is extra to the model row above.
+- Input sizes: the SDK. It trains classifiers at 224 x 224 and detectors at 320 x 320. The model trained on the phone also uses 224 x 224.
+- 44.7 MB: measured on one exported classifier test model (ResNet-18). The export prints the real size of each file it writes ("Saved ... MB").
+- A classifier kit also carries `finder.onnx` (YOLOX-Nano, 3.7 MB). It finds the boxes. It is extra to the model row above.
 
 ## How the owner measures speed and memory
 

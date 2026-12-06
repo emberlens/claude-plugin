@@ -72,37 +72,44 @@ struct EmberlensScreen: View {
             List(lines, id: \.self) { Text($0) }
         }
         .padding()
-        .onChange(of: pick) { item in
-            guard let item else { return }
-            Task { await run(item) }
+        .task(id: pick) {
+            guard let item = pick else { return }
+            await run(item)
         }
     }
 
     private func run(_ item: PhotosPickerItem) async {
         message = "Working..."
         do {
-            guard let data = try await item.loadTransferable(type: Data.self),
-                  let picked = UIImage(data: data) else {
+            guard let data = try await item.loadTransferable(type: Data.self) else {
                 message = "Could not read that photo."
                 return
             }
-            let found = try await Task.detached(priority: .userInitiated) { () -> [String] in
-                // An upright CGImage: draw the UIImage into a new image first.
-                let upright = UIGraphicsImageRenderer(size: picked.size).image { _ in
-                    picked.draw(at: .zero)
-                }
-                guard let cgImage = upright.cgImage else { return [] }
-                let model = try EmberlensModel(
-                    modelURL: Bundle.main.url(forResource: "model", withExtension: "onnx")!,
-                    configURL: Bundle.main.url(forResource: "model", withExtension: "json")!)
-                return try model.findAndName(cgImage).map { box in
-                    "\(box.name ?? "unknown")  \(Int(box.score * 100))%"
-                }
+            // Data can cross to another thread. The image is made there.
+            let found = try await Task.detached(priority: .userInitiated) {
+                try Self.findNames(in: data)
             }.value
             lines = found
             message = found.isEmpty ? "Nothing found." : "Found \(found.count)."
         } catch {
             message = error.localizedDescription
+        }
+    }
+
+    private nonisolated static func findNames(in data: Data) throws -> [String] {
+        guard let picked = UIImage(data: data) else { return [] }
+        // An upright CGImage at scale 1: draw the UIImage into a new image first.
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        let upright = UIGraphicsImageRenderer(size: picked.size, format: format).image { _ in
+            picked.draw(at: .zero)
+        }
+        guard let cgImage = upright.cgImage else { return [] }
+        let model = try EmberlensModel(
+            modelURL: Bundle.main.url(forResource: "model", withExtension: "onnx")!,
+            configURL: Bundle.main.url(forResource: "model", withExtension: "json")!)
+        return try model.findAndName(cgImage).map { box in
+            "\(box.name ?? "unknown")  \(Int(box.score * 100))%"
         }
     }
 }

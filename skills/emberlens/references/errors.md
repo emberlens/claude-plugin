@@ -17,7 +17,7 @@ python3 -m venv ~/.emberlens
 
 Error: `CUDA out of memory`, `MPS backend out of memory` or `MPS out of memory`
 
-The computer ran out of memory while training. Run the train command again with a smaller `--epochs` value, for example 10. If it still fails, train in Google Colab instead (see `check-and-train.md`).
+The computer ran out of memory while training. Run the train command again with an `--epochs` value smaller than the one you used (the default is 5 for classify and 10 for detect). If it still fails, train in Google Colab instead (see `check-and-train.md`).
 
 ## The export path is wrong
 

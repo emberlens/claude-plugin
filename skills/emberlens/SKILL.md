@@ -15,7 +15,7 @@ Work in this order. Each step has one reference file. Read it when you reach the
 
 1. **Plan the photos.** The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, the user makes the project in the app (New project).
 2. **Get the app and open the project.** See `references/get-app.md`.
-3. **Take, label and export photos.** The user does this in the app (Export). Same file.
+3. **Take, label and export photos.** The user does this in the app (Export). See `references/get-app.md`.
 4. **Check the dataset.** Run `emberlens check` and show the report. See `references/check-and-train.md`. The connector's `check_fit` tool can help judge whether the plan fits the goal.
 5. **Train.** On a laptop, or in Google Colab. See `references/check-and-train.md`.
 6. **Grade the model.** Find the weak labels and say which photos to take next. See `references/grading.md`.
@@ -39,8 +39,8 @@ Other files:
 
 Premium is $19.99, one time. There is no subscription and no trial.
 
-- Free: the export, check, training, and the grade counts in a status report.
-- Premium: Grade my model (it needs photo notes in the export), the app-ready kit, and the details in a status report.
+- Free: the export, check, training, and the photo counts in a status report.
+- Premium: Grade my model (it needs photo notes in the export), the app-ready kit, and the light and blur details in a status report.
 
 Never push Premium. Say what a step needs, then let the user choose.
 
@@ -48,7 +48,7 @@ Never push Premium. Say what a step needs, then let the user choose.
 
 These features are built but not in the App Store yet. Do not tell the user to tap them today. Say they are coming in the next app update. The owner moves a line out of this list when the feature ships.
 
-- **App-ready kit** (Premium): the app-ready kit is a tested model with ready code. The app exports ready code and a tested model. `references/integrate-*.md` build on it. Until it ships, tell the user to test the model in the app (Test step, Add model) and wait for the kit.
+- **App-ready kit** (Premium): the app exports a tested model with ready code. `references/integrate-*.md` build on it. Until it ships, tell the user to test the model in the app (Test step, Add model) and wait for the kit.
 - **Add photo notes**: an export option that records light, blur and size for each photo. The blur line in `emberlens check` and Grade my model need it.
 - **Grade my model** (Premium): `references/grading.md`.
 - **Get model from Drive**: after training in Colab, the Test step downloads the model from Google Drive. Until it ships, the user opens the `.onnx` from the Files app.

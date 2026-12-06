@@ -2,8 +2,6 @@
 
 This builds on the app-ready kit. The kit is Premium ($19.99 one time) and needs the next app update: it is not in the App Store yet (see SKILL.md). The kit holds a tested model and ready Kotlin code. You add it to the app, then call it from one screen. Do not write your own model code.
 
-The Emberlens app itself runs on iPhone only for now. The user makes the kit on the iPhone and builds the Android app on their computer.
-
 ## Before the kit exists
 
 Today the user can test the model on their own photos:
@@ -74,12 +72,19 @@ fun EmberlensScreen() {
     val scope = rememberCoroutineScope()
     var message by remember { mutableStateOf("Pick a photo.") }
     var lines by remember { mutableStateOf(listOf<String>()) }
-    // Create the model once and close it when the screen leaves.
-    val model = remember { EmberlensModel(context) }
-    DisposableEffect(Unit) { onDispose { model.close() } }
+    // Load the model off the main thread, once. Close it when the screen leaves.
+    val loaded = produceState<EmberlensModel?>(initialValue = null) {
+        value = withContext(Dispatchers.Default) { EmberlensModel(context) }
+        awaitDispose { value?.close() }
+    }
 
     val picker = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri: Uri? ->
         if (uri == null) return@rememberLauncherForActivityResult
+        val model = loaded.value
+        if (model == null) {
+            message = "The model is still loading."
+            return@rememberLauncherForActivityResult
+        }
         message = "Working..."
         scope.launch {
             try {
