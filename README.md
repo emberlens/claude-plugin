@@ -14,16 +14,16 @@ claude plugin marketplace add <path to this repo>
 claude plugin install emberlens@emberlens
 ```
 
-To try the skill alone, install the plugin and remove the connector.
+To try the skill alone, install the plugin, then disable the `emberlens` MCP server (in Claude Code, with `/mcp`) and test the skill alone.
 
 ## Owner steps (before submitting)
 
-Only the owner can do these. See `docs/connector-submission.md` for the fields to paste.
+Paths starting with `docs/` or `mcp/` are from the repo root; `skills/...` and `.mcp.json` are inside `plugin/`. Only the owner can do these. See `docs/connector-submission.md` for the fields to paste.
 
 1. Deploy the Worker: `npx wrangler deploy` in `mcp/`.
 2. Test the three tools in MCP Inspector against `https://mcp.emberlens.app/mcp`.
-3. Add the URL as a custom connector in the Claude app. Run the mango prompt from the brief's Acceptance.
-4. In a fresh Claude Code session, install the plugin with the two lines above and run the mango prompt. Then remove the connector and check the skill-only flow.
+3. Add the URL as a custom connector in the Claude app. Run the mango prompt in `docs/emberlens-mcp-to-skill-brief.md`, section Acceptance.
+4. In a fresh Claude Code session, install the plugin with the two lines above and run the mango prompt in `docs/emberlens-mcp-to-skill-brief.md`, section Acceptance. Then disable the `emberlens` MCP server (in Claude Code, with `/mcp`) and check the skill-only flow.
 5. Measure speed and memory on a real iPhone and fill the table in `skills/emberlens/references/estimate.md` (it says `not measured yet` until then).
 6. At claude.ai/directory/manage, submit the connector as an MCP connector and `plugin/` as a plugin bundle.
 

@@ -19,6 +19,13 @@ class PluginFilesTest(unittest.TestCase):
         self.assertEqual(data["version"], "0.1.0")
         self.assertEqual(data["license"], "BSD-3-Clause")
         self.assertEqual(data["author"]["email"], "contact@emberlens.app")
+        self.assertEqual(
+            data["description"],
+            "Train, grade and ship a custom image model that runs on the phone, with the Emberlens iPhone app and SDK.",
+        )
+        self.assertEqual(
+            data["keywords"], ["emberlens", "on-device", "image model", "onnx", "dataset"]
+        )
         self.assertEqual(data["homepage"], "https://emberlens.app/connector.html")
 
     def test_mcp_json(self):
