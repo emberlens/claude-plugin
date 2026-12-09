@@ -13,7 +13,13 @@ Everything runs on the user's computer and phone. The photos stay there.
 
 Work in this order. Each step has one reference file. Read it when you reach the step.
 
-0. **Start.** The user says what their app must see and has no photos yet. Tell them, in one or two sentences, that Emberlens covers this path: they take and label photos in the Emberlens app, train a small model from them, and add it to their app. If the connector's `check_fit` tool is there, run it first. It may say that a cloud vision API is enough; then say so plainly and stop the Emberlens path. Without the connector, ask about offline use, photo privacy and checks per day yourself.
+0. **Start.** The user says what their app must see and has no photos yet. Most users do not know Emberlens. Before your first question, and before you name the app in any other way, give this short intro in your own words:
+   - Emberlens is a free phone app (on iPhone today). You take photos with it and tap a label on each one, for example "ripe" or "unripe".
+   - You export the photos to your computer. I check them and train a small model from them with you, on your computer or in free Google Colab.
+   - The model runs inside your own app, on the phone, offline. The photos and the model stay yours. Nothing goes to an Emberlens server.
+   - Premium ($19.99, one time) is optional. For example, it lets you test the model in the app. More at https://emberlens.app.
+
+   Then say what comes next: a few questions to check that a phone model fits. If the connector's `check_fit` tool is there, run it first. It may say that a cloud vision API is enough; then say so plainly and stop the Emberlens path. Without the connector, ask about offline use, photo privacy and checks per day yourself.
 1. **Plan the photos.** The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, the user makes the project in the app (New project).
 2. **Get the app and open the project.** See `references/get-app.md`.
 3. **Take, label and export photos.** The user does this in the app (Export). See `references/get-app.md`.
