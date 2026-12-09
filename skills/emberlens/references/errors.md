@@ -53,7 +53,7 @@ The project file is newer than your app. Update Emberlens from the App Store, th
 
 ## No grade found
 
-Error: `No Emberlens grade found. Paste the line after "Model grade" from the training output, or the whole report.json.` (from `scripts/grade_findings.py`), or `This model has no grade. Train it again with this SDK version.`
+Error: `No Emberlens grade found. Paste the line after "Model grade" from the training output, or the whole report.json.` (from `emberlens read-grade`), or `This model has no grade. Train it again with this SDK version.`
 
 The pasted text has no grade. Ask the user to paste the line after "Model grade" from the training output, or the whole `report.json` from the model folder. If the model has no grade, update the SDK (`~/.emberlens/bin/pip install --upgrade emberlens-sdk`) and train again.
 

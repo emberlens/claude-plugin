@@ -22,16 +22,16 @@ If the training ran in Colab, the notebook prints the same line.
 
 ## Read the grade
 
-Save the pasted text to a file, or pipe it in. Run the script that comes with this skill. Use its full path, which is `scripts/grade_findings.py` in this skill's folder (the commands below show the short path):
+Save the pasted text to a file, or pipe it in. Run the SDK's `read-grade` command (SDK 0.4.0 or newer):
 
 ```
-python3 scripts/grade_findings.py 'grade.txt'
-python3 scripts/grade_findings.py - --json < 'grade.txt'
+~/.emberlens/bin/emberlens read-grade 'grade.txt'
+~/.emberlens/bin/emberlens read-grade - --json < 'grade.txt'
 ```
 
-It uses only the Python standard library. It says which labels are weak, where (dim light, blurry photos, small boxes) and which labels get mixed up. Show its text to the user. Say what it means in plain words, then say which photos to take next.
+It says which labels are weak, where (dim light, blurry photos, small boxes) and which labels get mixed up. Show its text to the user. Say what it means in plain words, then say which photos to take next.
 
-Add `--project 'project.emberlens-project.json'` with the bare project file (the one with `classes` at the top). Then the script also works out the photo tips for the weak labels.
+Add `--project 'project.emberlens-project.json'` with the bare project file (the one with `classes` at the top). Then the command also works out the photo tips for the weak labels.
 
 With `--json` it prints three keys:
 
@@ -39,13 +39,13 @@ With `--json` it prints three keys:
 - `text`: what to show the user.
 - `changes`: the `changes` list for `change_project` (`set_tips`). It is empty without `--project`.
 
-If the script says "No Emberlens grade found", the pasted text has no grade. See `errors.md`.
+If the command is not found (`invalid choice: 'read-grade'`), the SDK is older: see `errors.md`. If the command says "No Emberlens grade found", the pasted text has no grade. See `errors.md`.
 
 ## Put the tips in the project
 
 With `--project`, the `text` still ends with this sentence: To add them to the project, share the project file from the app ... and say "add the tips". Leave that sentence out when you already have `changes`.
 
-With the connector connected: call `change_project` with the newest project file and the `changes` from the script. Do not write the tips by hand. The tips go on the labels; the app shows them while the user takes photos. Each label keeps at most 3 tips, and the new ones come first.
+With the connector connected: call `change_project` with the newest project file and the `changes` from the command. Do not write the tips by hand. The tips go on the labels; the app shows them while the user takes photos. Each label keeps at most 3 tips, and the new ones come first.
 
 Without the connector: show the tips in the chat. The user adds them in the app, on the label (photo tips).
 

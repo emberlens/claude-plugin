@@ -1,6 +1,6 @@
 {
   "name": "emberlens",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Train, grade and ship a custom image model that runs on the phone, with the Emberlens phone app and SDK.",
   "author": {
     "name": "Emberlens",
