@@ -7,6 +7,13 @@
     "email": "contact@emberlens.app"
   },
   "homepage": "https://emberlens.app/connector.html",
+  "privacyPolicyUrl": "https://emberlens.app/privacy.html",
   "license": "BSD-3-Clause",
-  "keywords": ["emberlens", "on-device", "image model", "onnx", "dataset"]
+  "keywords": [
+    "emberlens",
+    "on-device",
+    "image model",
+    "onnx",
+    "dataset"
+  ]
 }

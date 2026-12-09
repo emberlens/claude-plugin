@@ -10,7 +10,7 @@ Docs: https://emberlens.app/connector.html
 ## Install
 
 ```
-claude plugin marketplace add <path to this repo>
+claude plugin marketplace add ./    # run in the repo root; a bare "." is refused
 claude plugin install emberlens@emberlens
 ```
 
