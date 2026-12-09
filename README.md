@@ -9,6 +9,18 @@ This plugin gives Claude two things:
 
 Your photos never go to the connector. They go only from your phone to your own laptop or Google Drive, when you send them.
 
+## Paid features
+
+The plugin, the connector and the Emberlens SDK are free. The Emberlens app is free too, with one optional paid upgrade: **Emberlens Premium** ($19.99, one time, no subscription), bought in the app.
+
+Claude's answers mention Premium, our own paid upgrade, in these places:
+
+- **The first answer.** Claude's short intro to Emberlens says that Premium exists, what it costs, and links to https://emberlens.app.
+- **A step that needs Premium.** Claude says so when a step uses a Premium feature: Add model (test a model in the app), photo notes in the export, Grade my model, the app-ready kit for iOS, Android, Flutter and React Native, and the light and blur details in a status report.
+- **A photo plan from the connector.** When photo notes are on, the plan says that photo notes are part of Premium.
+
+There are no affiliate links and no ads. Claude does not push Premium: it says what a step needs and lets you choose. Every free step works without it.
+
 ## Install
 
 In Claude Code:
