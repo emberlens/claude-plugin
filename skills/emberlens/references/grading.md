@@ -22,7 +22,7 @@ If the training ran in Colab, the notebook prints the same line.
 
 ## Read the grade
 
-Save the pasted text to a file, or pipe it in. Run the SDK's `read-grade` command (SDK 0.4.0 or newer):
+Save the pasted text to a file, or pipe it in. Run the SDK's `read-grade` command (SDK 0.4.1 or newer):
 
 ```
 ~/.emberlens/bin/emberlens read-grade 'grade.txt'
