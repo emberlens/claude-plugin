@@ -1,6 +1,6 @@
 # Get the app, open a project, export photos
 
-Emberlens is an iPhone app. You collect and label photos in it.
+Emberlens is a phone app. Today it is on iPhone. You collect and label photos in it.
 
 Get it: search for Emberlens in the App Store.
 

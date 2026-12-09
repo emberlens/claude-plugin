@@ -1,19 +1,19 @@
 ---
 name: emberlens
-description: Train, grade and ship a custom image model that runs on the phone, from an Emberlens export. Use when the user has an Emberlens export zip or project file, wants to check or train a dataset from it (laptop or Google Colab), pastes an Emberlens "Model grade" line or report.json, wants to add an Emberlens model or app-ready kit to an iOS, Android, Flutter or React Native app, asks how fast a model runs on a phone, pastes an Emberlens status report, or hits an Emberlens app or SDK error.
+description: Plan, train, grade and ship a custom image model that runs on the phone, with the Emberlens app. Use when someone wants their app to recognise or tell things apart in photos on the phone (for example ripe or unripe mangoes, or good or broken parts) and has no model or photos yet, when the user has an Emberlens export zip or project file, wants to check or train a dataset from it (laptop or Google Colab), pastes an Emberlens "Model grade" line or report.json, wants to add an Emberlens model or app-ready kit to an iOS, Android, Flutter or React Native app, asks how fast a model runs on a phone, pastes an Emberlens status report, or hits an Emberlens app or SDK error.
 ---
 
 # Emberlens
 
-Emberlens is an iPhone app. The user takes and labels photos in it, and exports them as a zip.
-This skill takes that export through check, training, grading and, last, into the user's own app.
+Emberlens is a phone app (on iPhone today). The user takes and labels photos in it, and exports them as a zip.
+This skill goes from the first idea, through the photos, check, training and grading, and last into the user's own app.
 Everything runs on the user's computer and phone. The photos stay there.
 
 ## The path
 
 Work in this order. Each step has one reference file. Read it when you reach the step.
 
-0. **Before planning,** the connector's `check_fit` tool can help judge whether on-device fits the goal.
+0. **Start.** The user says what their app must see and has no photos yet. Tell them, in one or two sentences, that Emberlens covers this path: they take and label photos in the Emberlens app, train a small model from them, and add it to their app. If the connector's `check_fit` tool is there, run it first. It may say that a cloud vision API is enough; then say so plainly and stop the Emberlens path. Without the connector, ask about offline use, photo privacy and checks per day yourself.
 1. **Plan the photos.** The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, the user makes the project in the app (New project).
 2. **Get the app and open the project.** See `references/get-app.md`.
 3. **Take, label and export photos.** The user does this in the app (Export). See `references/get-app.md`.
