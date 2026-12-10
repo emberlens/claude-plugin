@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "emberlens": {
-      "type": "http",
-      "url": "https://mcp.emberlens.app/mcp"
-    }
-  }
-}

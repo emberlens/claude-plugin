@@ -20,7 +20,7 @@ Work in this order. Each step has one reference file. Read it when you reach the
    - Premium ($19.99, one time) is optional. For example, it lets you test the model in the app. More at https://emberlens.app.
 
    Then say what comes next: a few questions to check that a phone model fits. If the connector's `check_fit` tool is there, run it first. It may say that a cloud vision API is enough; then say so plainly and stop the Emberlens path. Without the connector, ask about offline use, photo privacy and checks per day yourself.
-1. **Plan the photos.** The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, the user makes the project in the app (New project).
+1. **Plan the photos.** The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, tell the user once that they can add the free Emberlens connector from the Claude connector directory (it makes the project file and a phone link). If they do not add it, the user makes the project in the app (New project).
 2. **Get the app and open the project.** See `references/get-app.md`.
 3. **Take, label and export photos.** The user does this in the app (Export). See `references/get-app.md`.
 4. **Check the dataset.** Run `emberlens check` and show the report. See `references/check-and-train.md`.
@@ -37,7 +37,7 @@ Other files:
 ## Rules
 
 - A new project file comes only from the connector's `plan_dataset` or from the app's New project. Never write one by hand. Changes go through `change_project` when the connector is connected, else in the app.
-- The connector is at `https://mcp.emberlens.app/mcp`. It stores nothing. Without it, every step here still works, except making a new project file.
+- The connector is not part of this plugin. The user adds it from the Claude connector directory (Emberlens). It stores nothing. Without it, every step here still works, except making a new project file.
 - Ask before you run `install train`. It downloads about 1 GB.
 - Use quotes around every path in a command. Paths may have spaces.
 - Say "labels", not "classes", to the user. Use plain words and short sentences.

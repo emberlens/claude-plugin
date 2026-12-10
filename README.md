@@ -5,7 +5,7 @@ Emberlens helps you put a small image model in your own app. The model runs on t
 This plugin gives Claude two things:
 
 - **The Emberlens skill** (`skills/emberlens/`). It goes from your first idea to a model in your app: it plans the photos, checks and trains a dataset from an Emberlens export (on your laptop or in Google Colab), reads a model grade, adds the model to an iOS, Android, Flutter or React Native app, estimates phone speed, and explains app and SDK errors. It runs on your computer.
-- **The Emberlens connector** (`.mcp.json`). Three read-only tools at `https://mcp.emberlens.app/mcp`: `check_fit`, `plan_dataset` and `change_project`. The connector stores nothing and keeps no logs.
+- **The Emberlens connector is separate.** It is not in this plugin. Add it from the Claude connector directory (Emberlens) if you want Claude to make the project file and a phone link. It has three read-only tools: `check_fit`, `plan_dataset` and `change_project`. It stores nothing and keeps no logs. Without it, the skill still works: you make the project in the app.
 
 Your photos never go to the connector. They go only from your phone to your own laptop or Google Drive, when you send them.
 
