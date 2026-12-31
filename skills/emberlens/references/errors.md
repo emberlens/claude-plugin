@@ -6,18 +6,18 @@ Match the error text to a case. Matching ignores upper and lower case. Several f
 
 Error: `python3: command not found`, `command not found: python3`, or `No module named ...`
 
-Python is missing or the SDK is not installed. Install Python 3.9 or newer from python.org if it is missing. Then run these commands and try again.
+Python is missing or the SDK is not installed. Install Python 3.9 or newer from python.org if it is missing. Ask the user before you install the SDK. On a yes, run these commands and try again.
 
 ```
 python3 -m venv ~/.emberlens
-~/.emberlens/bin/pip install emberlens-sdk
+~/.emberlens/bin/pip install emberlens-sdk==0.4.1
 ```
 
 ## The SDK is too old for the command
 
 Error: `argument command: invalid choice: 'check'` (or another command name)
 
-The installed SDK is older than the skill. Run `~/.emberlens/bin/pip install --upgrade emberlens-sdk`, then run the command again. If pip cannot find a newer version, the new SDK is not on PyPI yet: tell the person and stop.
+The installed SDK is older than the skill. This skill needs version 0.4.1. On a yes from the user, run `~/.emberlens/bin/pip install emberlens-sdk==0.4.1`, then run the command again.
 
 ## The computer ran out of memory while training
 
@@ -55,7 +55,7 @@ The project file is newer than your app. Update Emberlens from the App Store, th
 
 Error: `No Emberlens grade found. Paste the line after "Model grade" from the training output, or the whole report.json.` (from `emberlens read-grade`), or `This model has no grade. Train it again with this SDK version.`
 
-The pasted text has no grade. Ask the user to paste the line after "Model grade" from the training output, or the whole `report.json` from the model folder. If the model has no grade, update the SDK (`~/.emberlens/bin/pip install --upgrade emberlens-sdk`) and train again.
+The pasted text has no grade. Ask the user to paste the line after "Model grade" from the training output, or the whole `report.json` from the model folder. If the model has no grade, ask the user, then set the SDK to version 0.4.1 (`~/.emberlens/bin/pip install emberlens-sdk==0.4.1`) and train again.
 
 ## Something else
 

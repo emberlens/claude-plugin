@@ -21,6 +21,14 @@ Claude's answers mention Premium, our own paid upgrade, in these places:
 
 There are no affiliate links and no ads. Claude does not push Premium: it says what a step needs and lets you choose. Every free step works without it.
 
+## What it installs
+
+The plugin has only text files and an icon. It has no scripts, no hooks and no bundled server.
+
+To check and train a dataset, the skill uses our own free SDK, `emberlens-sdk` 0.4.1 from PyPI. Claude tells you what it installs and runs it only on your yes. It goes into its own folder, `~/.emberlens`. To remove it, delete that folder. The source is public: https://github.com/emberlens/sdk.
+
+Training on your computer needs about 1 GB more (PyTorch and onnx). Claude asks again before that. If you say no, you can train in Google Colab.
+
 ## Install
 
 In Claude Code:

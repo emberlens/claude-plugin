@@ -4,11 +4,11 @@ Start with the check. Then pick where to train.
 
 ## 1. Set up the SDK
 
-You need Python 3.9 or newer. Run these two commands once. They set up the Emberlens SDK in its own folder.
+You need Python 3.9 or newer. Two commands set up the Emberlens SDK, once. First tell the user what they do: they install the free package `emberlens-sdk`, version 0.4.1, from PyPI into its own folder, `~/.emberlens`. To remove it, delete that folder. Run them only on a yes.
 
 ```
 python3 -m venv ~/.emberlens
-~/.emberlens/bin/pip install emberlens-sdk
+~/.emberlens/bin/pip install emberlens-sdk==0.4.1
 ```
 
 The SDK program is `~/.emberlens/bin/emberlens`.
