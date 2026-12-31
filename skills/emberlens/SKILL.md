@@ -20,7 +20,8 @@ Work in this order. Each step has one reference file. Read it when you reach the
    - Premium ($19.99, one time) is optional. For example, it lets you test the model in the app. More at https://emberlens.app.
 
    Then say what comes next: a few questions to check that a phone model fits. If the connector's `check_fit` tool is there, run it first. It may say that a cloud vision API is enough; then say so plainly and stop the Emberlens path. Without the connector, ask about offline use, photo privacy and checks per day yourself.
-1. **Plan the photos.** The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, tell the user once that they can add the free Emberlens connector from the Claude connector directory (it makes the project file and a phone link). If they do not add it, the user makes the project in the app (New project).
+   If another skill leads the talk, still run `check_fit` before you say yes or no to Emberlens. If Emberlens does not fit, say so in one or two sentences with the reason, and skip the intro.
+1. **Plan the photos.** If the answer needs many photos or many items together (for example the share of sick plants in a garden), read `references/many-photos.md` first. The connector's `plan_dataset` tool makes a project file with the labels and targets. Without the connector, tell the user once that they can add the free Emberlens connector from the Claude connector directory (it makes the project file and a phone link). If they do not add it, the user makes the project in the app (New project).
 2. **Get the app and open the project.** See `references/get-app.md`.
 3. **Take, label and export photos.** The user does this in the app (Export). See `references/get-app.md`.
 4. **Check the dataset.** Run `emberlens check` and show the report. See `references/check-and-train.md`.

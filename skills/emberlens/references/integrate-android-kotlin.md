@@ -113,6 +113,8 @@ fun EmberlensScreen() {
 }
 ```
 
+For one answer from many photos or items (a count, a share, or "is one broken?"), read `many-photos.md`.
+
 ## Check it
 
 Run the screen on a few photos you know. Compare with `test-report.md`. If the answers look wrong, check that `model.onnx` and `model.json` come from the same kit.
